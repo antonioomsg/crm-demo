@@ -1030,3 +1030,22 @@ ul.pulse2 .dl{grid-area:d}
   .d-buscador .wn-buscar .wn-orden{border:0;border-top:1px solid #e3e5dc;padding:10px 4px 2px;justify-content:space-between}
 }
 .wn-root .wn-otras .wn-card a > *{align-self:stretch;text-align:left;grid-column:auto!important}
+/* marca escrita y portada con mapa */
+.wn-word{display:flex;flex-direction:column;line-height:1;text-transform:none;letter-spacing:0}
+.wn-word b{font:500 30px/1 "Cinzel",var(--serif);letter-spacing:.14em;text-transform:uppercase}
+.wn-word small{font:400 11px/1 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--tinta-2);margin-top:6px}
+.wn-hero.con-mapa{position:relative}
+.wn-hero-mapa{position:absolute;right:0;top:0;bottom:0;width:52%;display:flex;align-items:center;justify-content:center;background:#e6dece;border-left:2px solid var(--tinta)}
+.wn-mapa{width:92%;height:auto;max-height:92%}
+.wn-mapa .g line{stroke:rgba(28,25,20,.08);stroke-width:1}
+.wn-mapa .es{fill:#f4efe5;stroke:var(--tinta);stroke-width:1.6}
+.wn-mapa .pt{fill:var(--cat,var(--oro));fill-opacity:.78;stroke:#fff;stroke-width:1.2;transition:fill-opacity .2s}
+.wn-mapa a:hover .pt{fill-opacity:1;stroke:var(--tinta)}
+.wn-mapa text{font:500 9px "IBM Plex Mono",monospace;letter-spacing:.06em;fill:var(--tinta)}
+@media (max-width:680px){
+  .wn-word b{font-size:22px}.wn-word small{font-size:9px}
+  .wn-hero.con-mapa{display:flex;flex-direction:column-reverse}
+  .wn-hero.con-mapa .wn-hero-mapa{position:static;width:100%;height:300px;border-left:0;border-bottom:2px solid var(--tinta)}
+  .d-catastro .wn-hero.con-mapa .wn-in{margin-top:0}
+}
+.wn-mapa text{paint-order:stroke;stroke:#f4efe5;stroke-width:3px}
