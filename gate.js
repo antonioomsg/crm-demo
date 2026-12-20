@@ -6,6 +6,8 @@
   const pw = document.getElementById('pw');
   const err = document.getElementById('err');
   const go = document.getElementById('go');
+  const pre = (new URLSearchParams(location.search).get('u') || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 40);
+  if (pre) { em.value = pre; pw.focus(); }
   document.getElementById('show').addEventListener('click', (ev) => {
     const hidden = pw.type === 'password';
     pw.type = hidden ? 'text' : 'password';
