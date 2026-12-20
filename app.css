@@ -1322,3 +1322,7 @@ ul.pulse2 .dl{grid-area:d}
 .d-catastro .wn-word b{font-family:"Fraunces",serif;font-weight:400;letter-spacing:.02em;color:#231d15}
 .d-catastro .wn-word small{font-family:"IBM Plex Mono",monospace;letter-spacing:.24em;color:#8a4b22}
 .d-buscador .wn-logo img{filter:brightness(1.08) contrast(1.25) saturate(.8);mix-blend-mode:multiply}
+/* saltos de la cabecera: la sección empieza justo bajo la cabecera fija */
+.wn-root #wn-lista,.wn-root #wn-vender,.wn-root #wn-contacto{scroll-margin-top:88px}
+.wn-root #wn-lista{scroll-margin-top:120px}
+@media (max-width:680px){.wn-root #wn-vender,.wn-root #wn-contacto{scroll-margin-top:68px}.wn-root #wn-lista{scroll-margin-top:96px}}
