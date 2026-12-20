@@ -1333,3 +1333,6 @@ ul.pulse2 .dl{grid-area:d}
 .d-catastro .wn-titulo h1{max-width:24ch}
 :is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-titulo .wn-precio{white-space:nowrap;font-size:clamp(24px,2.2vw,34px)}
 @media (max-width:680px){:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-titulo h1{font-size:30px}}
+/* red de colaboración */
+.clausulas{margin:8px 0 16px;padding-left:20px !important;display:grid;gap:8px;font-size:14px;line-height:1.55;color:var(--tinta-2)}
+#red-rep{max-width:100%;margin:4px 0 8px}

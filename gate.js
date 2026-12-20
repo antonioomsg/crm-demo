@@ -69,7 +69,13 @@
       if (!cod.length) throw new Error('sin acceso');
       const D = montar(rows);
       await loadApp(cod[0].codigo);
-      window.InmoApp.mount(D, D.users[0].id);
+      const red = async (fn, args = {}) => {
+        const r = await fetch(`${SB}/rest/v1/rpc/${encodeURIComponent(fn)}`, { method: 'POST', headers: { apikey: ANON, Authorization: `Bearer ${token}`, 'Content-Profile': 'inmo', 'Accept-Profile': 'inmo', 'Content-Type': 'application/json' }, body: JSON.stringify(args) });
+        const j = await r.json().catch(() => null);
+        if (!r.ok) throw new Error((j && j.message) || 'No se ha podido completar');
+        return j;
+      };
+      window.InmoApp.mount(D, D.users[0].id, red);
     } catch (e) {
       err.textContent = e.message === 'acceso' ? 'Correo o contraseña incorrectos.' : 'No se ha podido abrir la demostración. Inténtelo de nuevo.';
       go.disabled = false; go.textContent = 'Entrar';
