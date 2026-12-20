@@ -21,9 +21,11 @@
   const api = (token, path, extra = {}) => fetch(`${SB}/rest/v1/${path}`, { headers: { apikey: ANON, Authorization: `Bearer ${token}`, 'Accept-Profile': 'inmo', ...extra } });
 
   async function registros(token) {
+    const m = await api(token, 'miembros?select=empresa_id&order=empresa_id&limit=1').then((r) => r.json());
+    if (!Array.isArray(m) || !m.length) throw new Error('sin acceso');
     const out = [];
     for (let from = 0; ; from += 1000) {
-      const r = await api(token, 'registros?select=tipo,id,datos&order=tipo,id', { Range: `${from}-${from + 999}` });
+      const r = await api(token, `registros?select=tipo,id,datos&empresa_id=eq.${encodeURIComponent(m[0].empresa_id)}&order=tipo,id`, { Range: `${from}-${from + 999}` });
       if (!r.ok) throw new Error('datos');
       const page = await r.json();
       out.push(...page);
