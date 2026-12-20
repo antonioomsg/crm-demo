@@ -1326,3 +1326,10 @@ ul.pulse2 .dl{grid-area:d}
 .wn-root #wn-lista,.wn-root #wn-vender,.wn-root #wn-contacto{scroll-margin-top:88px}
 .wn-root #wn-lista{scroll-margin-top:120px}
 @media (max-width:680px){.wn-root #wn-vender,.wn-root #wn-contacto{scroll-margin-top:68px}.wn-root #wn-lista{scroll-margin-top:96px}}
+/* titular de la ficha: ancho de lectura, tamaño contenido en todos los temas */
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-titulo{align-items:end;gap:48px}
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-titulo h1{max-width:22ch;font-size:clamp(34px,3.6vw,54px);line-height:1.08;text-wrap:balance}
+.d-inversion .wn-titulo h1{font-size:clamp(26px,2.6vw,40px);max-width:28ch}
+.d-catastro .wn-titulo h1{max-width:24ch}
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-titulo .wn-precio{white-space:nowrap;font-size:clamp(24px,2.2vw,34px)}
+@media (max-width:680px){:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-titulo h1{font-size:30px}}
