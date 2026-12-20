@@ -1300,3 +1300,25 @@ ul.pulse2 .dl{grid-area:d}
 .d-inversion .wn-hero{padding-top:56px}
 .wn-root .wn-sub+.wn-hero-acts{margin-top:32px}
 :is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-head .wn-tel{border-radius:0}
+/* logos integrados en la cabecera, en monocromo del tema */
+.d-inversion .wn-logo img{background:none;padding:0;mix-blend-mode:normal;filter:brightness(0) invert(.92) sepia(.3);max-height:56px}
+.d-catastro .wn-logo img{filter:brightness(0);opacity:.86;mix-blend-mode:multiply}
+.d-buscador .wn-logo img{filter:grayscale(1) contrast(1.6) brightness(.55);mix-blend-mode:multiply}
+.d-revista .wn-logo img{mix-blend-mode:multiply}
+/* «con casa» con aire por debajo */
+.d-catastro main .wn-card a{padding:24px 0 34px}
+.d-catastro main .wn-card .wn-m .wn-casa{margin:0 0 -20px;letter-spacing:.12em}
+/* mapa de provincias */
+.d-catastro .wn-hero-mapa{filter:none;background:#efe6d2}
+.wn-mapa{width:88%;max-height:88%}
+.wn-mapa .pv{fill:#f7f1e3;stroke:#231d15;stroke-width:.45;stroke-linejoin:round}
+.wn-mapa .pv.on{fill:var(--cat,var(--oro));stroke:#231d15;stroke-width:.6}
+.wn-mapa .pv.on:hover{fill-opacity:1 !important}
+.wn-mapa text{font:500 5.6px "IBM Plex Mono",monospace;letter-spacing:.08em;fill:#231d15;paint-order:stroke;stroke:#f7f1e3;stroke-width:2px;pointer-events:none}
+.wn-mapa text .n{font:400 13px "Fraunces",serif;letter-spacing:0}
+.wn-mapa .ley{font-size:5.4px;letter-spacing:.2em;fill:#5d5343;stroke:none}
+.wn-mapa{width:100%;max-height:96%}
+.d-revista .wn-logo img{max-height:68px;max-width:240px}
+.d-catastro .wn-word b{font-family:"Fraunces",serif;font-weight:400;letter-spacing:.02em;color:#231d15}
+.d-catastro .wn-word small{font-family:"IBM Plex Mono",monospace;letter-spacing:.24em;color:#8a4b22}
+.d-buscador .wn-logo img{filter:brightness(1.08) contrast(1.25) saturate(.8);mix-blend-mode:multiply}
