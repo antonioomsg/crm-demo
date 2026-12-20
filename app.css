@@ -1049,3 +1049,254 @@ ul.pulse2 .dl{grid-area:d}
   .d-catastro .wn-hero.con-mapa .wn-in{margin-top:0}
 }
 .wn-mapa text{paint-order:stroke;stroke:#f4efe5;stroke-width:3px}
+
+/* ===== OLD MONEY · común ===== */
+.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador{--oc-sans:"Inter",var(--sans);font-family:var(--oc-sans);font-weight:300;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-band{background:var(--oc-deep);color:rgba(246,241,230,.78);font-size:12px;letter-spacing:.04em}
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-band i{width:5px;height:5px;border-radius:0;background:var(--oc-gilt);transform:rotate(45deg)}
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-head{background:var(--oc-bg);backdrop-filter:none;border-bottom:1px solid var(--oc-line)}
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-head .wn-in{height:88px}
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-head nav a{font:400 11.5px var(--oc-sans);letter-spacing:.2em;text-transform:uppercase}
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-head .wn-tel{font:400 12px var(--oc-sans);letter-spacing:.14em;color:var(--oc-acc);border-left-color:var(--oc-line)}
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .btn{border-radius:0;background:var(--oc-acc);border:1px solid var(--oc-acc);color:var(--oc-bg);font:500 11.5px/1 var(--oc-sans);letter-spacing:.22em;text-transform:uppercase;padding:0 32px;min-height:50px;box-shadow:none;transition:background .35s,color .35s,border-color .35s}
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .btn:hover{background:transparent;color:var(--oc-acc);border-color:var(--oc-acc)}
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .btn:active{transform:none}
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .btn.ghost,
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .btn.sec{background:transparent;color:var(--oc-ink);border-color:var(--oc-ink)}
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-hero .btn.ghost{color:#f6f1e6;border-color:rgba(246,241,230,.75);background:transparent}
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-hero .btn.ghost:hover{background:#f6f1e6;color:#1c1913;border-color:#f6f1e6}
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-card img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1),filter .6s}
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-card a:hover img{transform:scale(1.02)}
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-orden select,
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-form select{border-radius:0;border:1px solid var(--oc-line);background-color:var(--oc-panel);font-size:16px;color:var(--oc-ink)}
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-orden{font-size:11px;letter-spacing:.2em}
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-form{border-radius:0;border:1px solid var(--oc-line);background:var(--oc-panel);box-shadow:none;padding:48px}
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-form label{font:500 10.5px var(--oc-sans);letter-spacing:.24em;color:var(--oc-mut)}
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-form input,
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-form textarea{border:0;border-bottom:1px solid var(--oc-line);border-radius:0;background:transparent;color:var(--oc-ink);font:300 16px var(--oc-sans)}
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-form input:focus,
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-form textarea:focus{border-bottom-color:var(--oc-acc)}
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-foot{background:var(--oc-deep);color:rgba(246,241,230,.62);letter-spacing:.06em;border-top:3px double var(--oc-gilt)}
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-vender li::before{content:counter(paso,upper-roman);font-style:italic}
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) :focus-visible{outline:1px solid var(--oc-acc);outline-offset:4px}
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-aside{border-radius:0;background:var(--oc-panel);border-color:var(--oc-line)}
+
+/* ===== OLD MONEY · hacienda ===== */
+.d-hacienda{--tinta:#1e1b17;--tinta-2:#5a5348;--oro:#6e1a1f;--oro-texto:#6e1a1f;--crema:#efe7d6;--filete:#d9cfb8;--noche:#1f2733;
+--oc-bg:#f7f2e8;--oc-panel:#fbf8f1;--oc-ink:#1e1b17;--oc-mut:#5a5348;--oc-acc:#6e1a1f;--oc-gilt:#a58a4b;--oc-line:#d9cfb8;--oc-deep:#1f2733;background:#f7f2e8;color:#1e1b17}
+.d-hacienda h1,.d-hacienda h2,.d-hacienda h3,.d-hacienda .wn-precio,.d-hacienda .wn-cifras b,.d-hacienda .wn-t{font-family:"Cormorant Garamond",serif;letter-spacing:.005em}
+.d-hacienda h2{font-weight:400;font-size:clamp(32px,3.4vw,48px)}
+.d-hacienda .wn-kicker,.d-hacienda .wn-eyebrow{font:400 11px/1.4 "Cinzel",serif;letter-spacing:.28em;text-transform:uppercase;color:#6e1a1f}
+.d-hacienda .wn-hero{min-height:calc(100vh - 140px);padding-bottom:0;align-items:center}
+.d-hacienda .wn-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,21,17,.42),rgba(24,21,17,.58));pointer-events:none}
+.d-hacienda .wn-hero::before{content:"";position:absolute;inset:28px;border:1px solid rgba(247,242,232,.5);outline:1px solid rgba(247,242,232,.25);outline-offset:6px;z-index:2;pointer-events:none}
+.d-hacienda .wn-hero .wn-in{position:relative;z-index:3}
+.d-hacienda .wn-hero h1{font-weight:500;font-size:clamp(44px,6.2vw,96px);line-height:1.02;color:#f7f2e8;text-shadow:0 2px 30px rgba(0,0,0,.3)}
+.d-hacienda .wn-hero .wn-kicker{color:#e6dcc2}
+.d-hacienda .wn-cifras{border:0;background:linear-gradient(#a58a4b,#a58a4b) 0 100%/100% 1px no-repeat,linear-gradient(#a58a4b,#a58a4b) 0 calc(100% - 4px)/100% 1px no-repeat}
+.d-hacienda .wn-cifras .wn-in{gap:0;padding-top:56px;padding-bottom:56px}
+.d-hacienda .wn-cifras p{font:400 10.5px "Cinzel",serif;letter-spacing:.26em;text-transform:uppercase;color:#5a5348;padding:0 80px}
+.d-hacienda .wn-cifras p+p{border-left:1px solid #d9cfb8}
+.d-hacienda .wn-cifras b{font-weight:400;font-size:clamp(40px,4vw,56px);color:#1e1b17;margin-bottom:8px}
+.d-hacienda .wn-lista-h{padding-bottom:20px;margin-bottom:24px;background:linear-gradient(#a58a4b,#a58a4b) 0 100%/100% 1px no-repeat,linear-gradient(#a58a4b,#a58a4b) 0 calc(100% - 4px)/100% 1px no-repeat}
+.d-hacienda .wn-filtros{border:0;padding-bottom:24px;gap:0}
+.d-hacienda .wn-filtros a{border:0;border-bottom:1px solid transparent;border-radius:0;background:none;padding:0 4px;margin-right:24px;font:400 11.5px var(--oc-sans);letter-spacing:.2em;text-transform:uppercase;color:#5a5348}
+.d-hacienda .wn-filtros a.on,.d-hacienda .wn-filtros a:hover{background:none;color:#1e1b17;border-bottom-color:#6e1a1f}
+.d-hacienda .wn-grid{gap:72px 40px}
+.d-hacienda .wn-card figure{margin-bottom:20px}
+.d-hacienda .wn-t{font-weight:500;font-size:22px;line-height:1.25;text-wrap:balance;color:#1e1b17}
+.d-hacienda .wn-card:first-child .wn-t{font-size:40px;font-weight:400;line-height:1.1}
+.d-hacienda .wn-m{border-top:1px solid #d9cfb8;padding-top:12px;font-size:13px;letter-spacing:.04em;color:#5a5348}
+.d-hacienda .wn-m b{font:500 20px "Cormorant Garamond",serif;color:#6e1a1f;letter-spacing:0}
+.d-hacienda .wn-tag{border-radius:0;background:rgba(247,242,232,.94);color:#1e1b17;font:500 10px var(--oc-sans);letter-spacing:.22em;padding:6px 10px}
+.d-hacienda .wn-vender{background:#efe7d6;padding:104px 0}
+.d-hacienda .wn-vender li{border-top:3px double #a58a4b;font-size:15px}
+.d-hacienda .wn-vender li::before{font:italic 400 20px "Cormorant Garamond",serif;color:#6e1a1f}
+.d-hacienda .wn-vender li b{font:500 24px/1.2 "Cormorant Garamond",serif}
+.d-hacienda .wn-contact h2{font-weight:400}
+.d-hacienda .wn-word b{color:#1e1b17}
+
+/* ===== OLD MONEY · catastro ===== */
+.d-catastro{--cat:#8a4b22;--cat-bg:#ece4d2;--tinta:#231d15;--tinta-2:#5d5343;--oro:#8a4b22;--oro-texto:#8a4b22;--crema:#f4eee0;--filete:#cdbfa3;--noche:#2a2219;
+--oc-bg:#ece4d2;--oc-panel:#f4eee0;--oc-ink:#231d15;--oc-mut:#5d5343;--oc-acc:#231d15;--oc-gilt:#c9ae78;--oc-line:#cdbfa3;--oc-deep:#2a2219;background:#ece4d2;color:#231d15}
+.d-catastro h1,.d-catastro h2,.d-catastro h3,.d-catastro .wn-t,.d-catastro .wn-precio,.d-catastro .wn-hechos li{font-family:"Fraunces",serif;font-stretch:100%;font-weight:400;text-transform:none;letter-spacing:-.01em}
+.d-catastro h1{font-size:clamp(40px,5vw,76px);line-height:1.04;max-width:calc(48% - 40px)}
+.d-catastro .wn-hero h1{max-width:calc(48% - 40px);font-size:clamp(40px,5vw,76px)}
+.d-catastro h2{font-size:clamp(30px,3vw,44px)}
+.d-catastro .wn-kicker,.d-catastro .wn-eyebrow{font:400 11px/1.4 "IBM Plex Mono",monospace;letter-spacing:.14em;color:#8a4b22}
+.d-catastro .wn-head{background:#ece4d2;border-bottom:3px double #231d15}
+.d-catastro .btn:hover{background:#8a4b22;border-color:#8a4b22;color:#f4eee0}
+.d-catastro .wn-hero{border-bottom:1px solid #231d15;min-height:600px}
+.d-catastro .wn-hero-mapa{background:#e3d8c0;border-left:1px solid #231d15;filter:sepia(.55) saturate(.65) contrast(.95)}
+.d-catastro .wn-hero-mapa::after{content:"";position:absolute;inset:18px;border:3px double rgba(35,29,21,.55);pointer-events:none}
+.d-catastro .wn-cifras{background:#2a2219;color:#ece4d2}
+.d-catastro .wn-cifras .wn-in{padding:0 40px}
+.d-catastro .wn-cifras p{color:rgba(236,228,210,.75);border-left:1px solid rgba(201,174,120,.35);font:400 11.5px "IBM Plex Mono",monospace;letter-spacing:.16em}
+.d-catastro .wn-cifras b{font:300 clamp(44px,4.8vw,68px)/1 "Fraunces",serif;color:#c9ae78;letter-spacing:-.02em;text-transform:none}
+.d-catastro .wn-filtros{border-bottom:1px solid #231d15}
+.d-catastro .wn-filtros a{border-radius:0;border:1px solid #cdbfa3;font:400 11.5px "IBM Plex Mono",monospace;letter-spacing:.1em;min-height:44px;color:#231d15}
+.d-catastro .wn-filtros a.on{background:#231d15;border-color:#231d15;color:#f4eee0}
+.d-catastro main .wn-grid{border-top:3px double #231d15;counter-reset:fol}
+.d-catastro main .wn-card{counter-increment:fol}
+.d-catastro main .wn-card a{grid-template-columns:200px 104px minmax(0,1fr) 190px 140px;border-bottom:1px dotted rgba(35,29,21,.45);padding:22px 0;gap:28px}
+.d-catastro main .wn-card a:hover{background:#e4d9c1}
+.d-catastro main .wn-card figure{filter:sepia(.25) saturate(.8)}
+.d-catastro main .wn-card .wn-eyebrow::before{content:"Fol. " counter(fol,decimal-leading-zero);display:block;color:#5d5343;margin-bottom:6px}
+.d-catastro main .wn-card .wn-t{font-size:21px;line-height:1.25;-webkit-line-clamp:2;text-transform:none}
+.d-catastro main .wn-card .wn-m span.wn-sup{font:500 clamp(30px,3vw,40px)/1 "Archivo",sans-serif;font-stretch:75%;letter-spacing:0;text-transform:none;color:#8a4b22;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-variant-numeric:lining-nums}
+.d-catastro main .wn-card .wn-m b{font:500 15px "IBM Plex Mono",monospace;color:#231d15}
+.d-catastro .wn-vender{background:#2a2219;color:#ece4d2}
+.d-catastro .wn-vender h2{color:#f4eee0}
+.d-catastro .wn-vender li{border-top:1px solid rgba(201,174,120,.4)}
+.d-catastro .wn-vender li b{font:400 21px/1.2 "Fraunces",serif;font-stretch:100%;text-transform:none;color:#f4eee0}
+.d-catastro .wn-vender li::before{font:400 12px "IBM Plex Mono",monospace;color:#c9ae78;font-style:normal;content:"Art. " counter(paso,upper-roman)}
+.d-catastro .wn-vender .btn{background:#c9ae78;border-color:#c9ae78;color:#2a2219}
+.d-catastro .wn-vender .btn:hover{background:transparent;color:#c9ae78}
+.d-catastro .wn-contact{background:#f4eee0}
+.d-catastro .wn-form{background:#f4eee0;border:1px solid #231d15;outline:1px solid #231d15;outline-offset:-8px;box-shadow:none}
+.d-catastro .wn-aside{border:1px solid #231d15}
+
+/* ===== OLD MONEY · revista ===== */
+.d-revista{--rv:#3f5236;--tinta:#22201b;--tinta-2:#5c574b;--oro:#3f5236;--oro-texto:#3f5236;--crema:#efe9da;--filete:#d8d0bc;--noche:#2b3626;
+--oc-bg:#f4efe4;--oc-panel:#fbf8f0;--oc-ink:#22201b;--oc-mut:#5c574b;--oc-acc:#3f5236;--oc-gilt:#9a8a5a;--oc-line:#d8d0bc;--oc-deep:#2b3626;background:#f4efe4;color:#22201b}
+.d-revista h1,.d-revista h2,.d-revista h3,.d-revista .wn-t,.d-revista .wn-cifras b{font-family:"Instrument Serif",serif;font-weight:400;letter-spacing:-.01em}
+.d-revista h1{font-style:normal;font-size:clamp(52px,7vw,112px);line-height:.96;max-width:12ch}
+.d-revista .wn-hero h1{color:#f6f1e6;font-style:normal}
+.d-revista .wn-kicker,.d-revista .wn-eyebrow{font:500 10.5px var(--oc-sans);letter-spacing:.24em;text-transform:uppercase;color:#3f5236}
+.d-revista .wn-hero .wn-kicker{color:#efe6cf}
+.d-revista .wn-hero{margin:0 40px;border-radius:0}
+.d-revista .wn-cifras .wn-in{gap:96px}
+.d-revista .wn-cifras b{font-size:48px;font-style:normal;color:#3f5236}
+.d-revista .wn-cifras p{font:500 10.5px var(--oc-sans);letter-spacing:.22em;text-transform:uppercase}
+.d-revista .wn-lista-h h2{font-style:normal;font-size:clamp(40px,5vw,72px)}
+.d-revista .wn-filtros a{font:italic 400 20px "Instrument Serif",serif;letter-spacing:0;text-transform:none;color:#5c574b;min-height:44px}
+.d-revista .wn-filtros a.on{font-style:italic;color:#22201b;text-decoration-color:#9a8a5a}
+.d-revista main .wn-grid{gap:96px}
+.d-revista main .wn-card figure{background:#fbf8f0;padding:14px;border:1px solid #d8d0bc;border-radius:0;aspect-ratio:auto}
+.d-revista main .wn-card figure img{height:auto;aspect-ratio:5/4}
+.d-revista main .wn-card .wn-eyebrow::before{content:"Nº " counter(num,upper-roman);font:italic 400 64px/1 "Instrument Serif",serif;color:#3f5236;margin-bottom:16px}
+.d-revista main .wn-card .wn-t{font-size:clamp(34px,3.4vw,48px);line-height:1.05;-webkit-line-clamp:3}
+.d-revista main .wn-card .wn-m{font:500 12px var(--oc-sans);letter-spacing:.18em;text-transform:uppercase;color:#5c574b;border-top:1px solid #d8d0bc;padding-top:14px}
+.d-revista main .wn-card .wn-m b{font:400 28px "Instrument Serif",serif;letter-spacing:0;text-transform:none;color:#22201b}
+.d-revista .wn-vender{background:#2b3626;color:#f4efe4}
+.d-revista .wn-vender h2{font-style:normal;color:#f4efe4}
+.d-revista .wn-vender li{border-top:1px solid rgba(201,184,128,.5);color:rgba(244,239,228,.8)}
+.d-revista .wn-vender li::before,.d-revista .wn-vender li b{color:#e9dfc2;font-family:"Instrument Serif",serif}
+.d-revista .wn-vender .btn{background:transparent;border-color:#e9dfc2;color:#e9dfc2}
+.d-revista .wn-vender .btn:hover{background:#e9dfc2;color:#2b3626}
+.d-revista .wn-contact h2{font-style:normal}
+.d-revista .wn-otras .wn-card figure{padding:0;border:0}
+
+/* ===== OLD MONEY · inversion ===== */
+.d-inversion{--iv:#b8a569;--iv-bg:#0f1a28;--iv-2:#152337;--iv-l:rgba(184,165,105,.24);--tinta:#ece6d6;--tinta-2:#a8a594;--oro:#b8a569;--oro-texto:#b8a569;--crema:#152337;--filete:rgba(184,165,105,.24);--noche:#0a121d;
+--oc-bg:#0f1a28;--oc-panel:#152337;--oc-ink:#ece6d6;--oc-mut:#a8a594;--oc-acc:#b8a569;--oc-gilt:#b8a569;--oc-line:rgba(184,165,105,.24);--oc-deep:#0a121d;background:#0f1a28;color:#ece6d6}
+.d-inversion h1,.d-inversion h2,.d-inversion h3,.d-inversion .wn-precio,.d-inversion .wn-hechos li{font-family:"Cinzel",serif;font-weight:400;letter-spacing:.07em;color:#ece6d6}
+.d-inversion h1{font-size:clamp(34px,4.6vw,68px);line-height:1.15;max-width:16ch}
+.d-inversion h2{font-size:clamp(24px,2.6vw,36px);line-height:1.2}
+.d-inversion .wn-kicker,.d-inversion .wn-eyebrow,.d-inversion .wn-tag,.d-inversion .wn-m,.d-inversion .wn-cifras,.d-inversion .wn-hechos span{font-family:var(--oc-sans)}
+.d-inversion .wn-kicker,.d-inversion .wn-eyebrow{font:500 10.5px var(--oc-sans);letter-spacing:.24em;text-transform:uppercase;color:#b8a569}
+.d-inversion .wn-head{background:rgba(15,26,40,.96)}
+.d-inversion .btn{color:#0f1a28}
+.d-inversion .btn:hover{background:transparent;color:#b8a569;border-color:#b8a569}
+.d-inversion .btn.sec{color:#b8a569;border-color:#b8a569;background:transparent}
+.d-inversion .wn-hero{min-height:72vh}
+.d-inversion .wn-hero::after{background:linear-gradient(90deg,rgba(15,26,40,.94) 0,rgba(15,26,40,.62) 55%,rgba(15,26,40,.2))}
+.d-inversion .wn-cifras{background:#0f1a28;border:0;border-top:3px double rgba(184,165,105,.5);border-bottom:1px solid rgba(184,165,105,.24)}
+.d-inversion .wn-cifras b{font:400 40px/1.1 "Cinzel",serif;letter-spacing:.04em;color:#ece6d6;font-variant-numeric:lining-nums tabular-nums}
+.d-inversion .wn-cifras p{font:500 10.5px var(--oc-sans);letter-spacing:.24em;color:#a8a594}
+.d-inversion .wn-filtros a{font:500 11px var(--oc-sans);letter-spacing:.2em;color:#a8a594;min-height:44px}
+.d-inversion .wn-filtros a.on{color:#b8a569;border-bottom-color:#b8a569;background:none}
+.d-inversion .wn-grid{gap:0;background:transparent;border:0;border-top:1px solid var(--iv-l);border-left:1px solid var(--iv-l)}
+.d-inversion .wn-card{background:transparent;border-right:1px solid var(--iv-l);border-bottom:1px solid var(--iv-l)}
+.d-inversion .wn-card a{padding:20px}
+.d-inversion .wn-card a:hover{background:#152337;box-shadow:inset 0 2px 0 #b8a569}
+.d-inversion .wn-card figure{aspect-ratio:4/3;border-radius:0}
+.d-inversion .wn-card img{filter:saturate(.78) brightness(.92)}
+.d-inversion .wn-tag{background:rgba(15,26,40,.82);color:#b8a569;border:1px solid rgba(184,165,105,.55);border-radius:0;font:500 9.5px var(--oc-sans);letter-spacing:.2em}
+.d-inversion .wn-t{color:#ece6d6;font:400 16px/1.35 var(--oc-sans);letter-spacing:0}
+.d-inversion .wn-m{font-size:12px;letter-spacing:.06em;color:#a8a594;border-top:1px solid var(--iv-l);font-variant-numeric:tabular-nums}
+.d-inversion .wn-m i{color:#b8a569;font-style:normal}
+.d-inversion .wn-m b{color:#ece6d6;font:500 17px var(--oc-sans);letter-spacing:0}
+.d-inversion .wn-vender{background:#152337}
+.d-inversion .wn-vender h2{color:#ece6d6}
+.d-inversion .wn-vender li{border-top:1px solid rgba(184,165,105,.4);color:#a8a594}
+.d-inversion .wn-vender li::before{font:italic 400 18px "Cinzel",serif;color:#b8a569}
+.d-inversion .wn-vender li b{font:400 17px var(--oc-sans);letter-spacing:.02em;color:#ece6d6}
+.d-inversion .wn-form{background:#152337}
+.d-inversion .wn-form input,.d-inversion .wn-form textarea{color:#ece6d6}
+.d-inversion .wn-foot{background:#0a121d}
+.d-inversion .wn-logo img{filter:none;mix-blend-mode:normal;background:#ece6d6;padding:4px 8px}
+
+/* ===== OLD MONEY · buscador ===== */
+.d-buscador{--bv:#1f3d2f;--bn:#9a7b3c;--tinta:#1c2420;--tinta-2:#56605a;--oro:#1f3d2f;--oro-texto:#1f3d2f;--crema:#efeade;--filete:#d9d4c5;--noche:#17251d;
+--oc-bg:#f6f3ec;--oc-panel:#fffdf8;--oc-ink:#1c2420;--oc-mut:#56605a;--oc-acc:#1f3d2f;--oc-gilt:#9a7b3c;--oc-line:#d9d4c5;--oc-deep:#17251d;background:#f6f3ec;color:#1c2420}
+.d-buscador h1,.d-buscador h2,.d-buscador h3,.d-buscador .wn-t,.d-buscador .wn-cifras b,.d-buscador .wn-m b,.d-buscador .wn-precio,.d-buscador .wn-hechos li{font-family:"Fraunces",serif;font-weight:400;letter-spacing:-.01em}
+.d-buscador h1{font-size:clamp(40px,5vw,76px);line-height:1.05}
+.d-buscador .wn-hero h1{color:#f6f3ec;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.d-buscador .wn-kicker,.d-buscador .wn-eyebrow{font:500 10.5px var(--oc-sans);letter-spacing:.22em;text-transform:uppercase;color:#1f3d2f}
+.d-buscador .wn-hero .wn-kicker{color:#efe6cf}
+.d-buscador .wn-head{background:#f6f3ec;border-bottom:1px solid #d9d4c5}
+.d-buscador .wn-head .wn-tel{font-weight:400;color:#1f3d2f}
+.d-buscador .wn-hero{margin:0;border-radius:0;min-height:72vh}
+.d-buscador .wn-hero::after{background:linear-gradient(180deg,rgba(23,37,29,.5),rgba(23,37,29,.3) 50%,rgba(23,37,29,.6))}
+.d-buscador .wn-hero .btn{background:#f6f3ec;color:#17251d;border-color:#f6f3ec}
+.d-buscador .wn-hero .btn:hover{background:transparent;color:#f6f3ec}
+.d-buscador .wn-buscar{border-radius:2px;background:#fffdf8;padding:6px;gap:0;box-shadow:0 24px 50px -28px rgba(0,0,0,.55);border:1px solid rgba(154,123,60,.5)}
+.d-buscador .wn-hero .wn-buscar .wn-filtros{border-radius:0;background:none;padding:0;gap:0;box-shadow:none;border:0}
+.d-buscador .wn-hero .wn-filtros a{border:0;border-right:1px solid #d9d4c5;border-radius:0;background:none;font:500 11.5px var(--oc-sans);letter-spacing:.16em;text-transform:uppercase;color:#1c2420;min-height:52px;padding:0 22px}
+.d-buscador .wn-hero .wn-filtros a:last-child{border-right:0}
+.d-buscador .wn-hero .wn-filtros a.on{background:#1f3d2f;color:#fffdf8}
+.d-buscador .wn-buscar .wn-orden{border-left:1px solid #d9d4c5}
+.d-buscador .wn-buscar .wn-orden select{border-radius:0}
+.d-buscador .wn-cifras .wn-in{gap:0;padding-top:48px}
+.d-buscador .wn-cifras p{background:none;border-radius:0;padding:0 48px;font:500 10.5px var(--oc-sans);letter-spacing:.22em;text-transform:uppercase;border-left:1px solid #d9d4c5}
+.d-buscador .wn-cifras p:first-child{border-left:0}
+.d-buscador .wn-cifras b{font-size:40px;color:#1f3d2f}
+.d-buscador .wn-filtros a{border-radius:0}
+.d-buscador .wn-grid{gap:56px 28px}
+.d-buscador .wn-card a{background:transparent;border-radius:0;padding:0;box-shadow:none}
+.d-buscador .wn-card a:hover{transform:none;box-shadow:none}
+.d-buscador .wn-card figure{border-radius:0;margin-bottom:18px}
+.d-buscador .wn-card .wn-eyebrow,.d-buscador .wn-card .wn-t,.d-buscador .wn-card .wn-m{padding:0}
+.d-buscador .wn-t{font-size:19px;line-height:1.3;text-wrap:balance;-webkit-line-clamp:2}
+.d-buscador .wn-m{border-top:1px solid #d9d4c5;padding-top:12px;font-size:13px;color:#56605a}
+.d-buscador .wn-m b{font-size:18px;color:#1f3d2f}
+.d-buscador .wn-tag{border-radius:0;background:#fffdf8;color:#1f3d2f;font:500 10px var(--oc-sans);letter-spacing:.16em;padding:6px 10px}
+.d-buscador .wn-vender{margin:96px 0 0;border-radius:0;background:#17251d;color:#f6f3ec}
+.d-buscador .wn-vender h2{color:#f6f3ec}
+.d-buscador .wn-vender li{background:none;border-radius:0;padding:20px 0 0;border-top:1px solid rgba(154,123,60,.6)}
+.d-buscador .wn-vender li,.d-buscador .wn-vender li::before{color:rgba(246,243,236,.8)}
+.d-buscador .wn-vender li b{font-family:"Fraunces",serif;font-weight:400;font-size:21px;color:#f6f3ec}
+.d-buscador .wn-vender .btn{background:#f6f3ec;color:#17251d;border-color:#f6f3ec}
+.d-buscador .wn-vender .btn:hover{background:transparent;color:#f6f3ec}
+.d-buscador .wn-form{border-radius:0;background:#fffdf8;border:1px solid #d9d4c5}
+.d-buscador .wn-form input,.d-buscador .wn-form textarea{border:0;border-bottom:1px solid #d9d4c5;border-radius:0;background:transparent;padding:12px 2px}
+.d-buscador .wn-form select{border-radius:0;background-color:#fffdf8}
+.d-buscador .wn-gal,.d-buscador .wn-aside{border-radius:0}
+
+@media (max-width:680px){
+  .d-hacienda .wn-hero::before{inset:14px}
+  .d-hacienda .wn-cifras p{padding:0 12px}
+  .d-catastro h1,.d-catastro .wn-hero h1{max-width:none;font-size:40px}
+  .d-catastro main .wn-card a{grid-template-columns:120px minmax(0,1fr);gap:6px 16px;padding:16px 0}
+  .d-catastro main .wn-card .wn-m span.wn-sup{font-size:28px}
+  .d-revista .wn-hero{margin:0 12px}
+  .d-revista main .wn-grid{gap:56px}
+  .d-revista main .wn-card .wn-eyebrow::before{font-size:40px}
+  .d-buscador .wn-buscar{border-radius:2px}
+  .d-buscador .wn-cifras p{padding:0 14px}
+  :is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-form{padding:24px}
+  :is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-head .wn-in{height:68px}
+}
+.wn-root .wn-sub{max-width:44ch;margin:18px 0 0;font:300 clamp(16px,1.4vw,19px)/1.55 var(--oc-sans,var(--sans));color:inherit;opacity:.86}
+.d-hacienda .wn-hero .wn-sub{margin-left:auto;margin-right:auto;color:#efe7d6}
+.d-revista .wn-hero .wn-sub,.d-buscador .wn-hero .wn-sub,.d-inversion .wn-hero .wn-sub{color:#efe6cf}
+.d-catastro .wn-hero .wn-sub{color:#5d5343;max-width:calc(48% - 40px)}
+@media (max-width:680px){.d-catastro .wn-hero .wn-sub{max-width:none}}
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .btn,:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-hero .btn{border-radius:0}
+.d-catastro .wn-hero .btn.ghost{color:#231d15;border-color:#231d15}
+.d-catastro .wn-hero .btn.ghost:hover{background:#231d15;color:#f4eee0}
+.d-inversion .wn-hero h1{font-size:clamp(30px,3.6vw,54px);letter-spacing:.05em;max-width:18ch}
+.d-inversion .wn-hero{padding-top:56px}
+.wn-root .wn-sub+.wn-hero-acts{margin-top:32px}
+:is(.d-hacienda,.d-catastro,.d-revista,.d-inversion,.d-buscador) .wn-head .wn-tel{border-radius:0}
