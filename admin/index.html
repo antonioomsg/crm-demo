@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src https://dpmfvzshhdwyahbyjcoq.supabase.co; base-uri 'none'; form-action 'none'">
+<title>Administración</title>
+<link rel="stylesheet" href="admin.css?v=20261224143455">
+</head>
+<body>
+<main id="admin" tabindex="-1">
+  <form id="entrar" class="caja estrecha" autocomplete="on">
+    <h1>Administración</h1>
+    <label for="us">Usuario</label>
+    <input id="us" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+    <label for="cl">Contraseña</label>
+    <input id="cl" type="password" autocomplete="current-password" required>
+    <p class="mal" id="mal-entrar" role="alert"></p>
+    <button class="boton" type="submit">Entrar</button>
+  </form>
+</main>
+<noscript><p class="caja">Active JavaScript en su navegador.</p></noscript>
+<script src="admin.js?v=20261224143455"></script>
+</body>
+</html>
