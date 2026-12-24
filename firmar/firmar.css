@@ -1,0 +1,69 @@
+@font-face{font-family:"Inter";font-weight:400;font-display:swap;src:url(../fonts/Inter-400.ttf)}
+@font-face{font-family:"Inter";font-weight:500;font-display:swap;src:url(../fonts/Inter-500.ttf)}
+:root{--tinta:#1d1d1f;--tinta-2:#5c5c61;--filete:#d9d9de;--fondo:#f1f1ef;--alerta:#8E3B2E}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0;background:var(--fondo);color:var(--tinta);font:400 16px/1.5 "Inter",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+main{padding:20px 0 calc(48px + env(safe-area-inset-bottom));outline:0}
+:focus-visible{outline:2px solid var(--tinta);outline-offset:2px}
+h1:focus{outline:0}
+.espera{text-align:center;padding:30vh 24px 0;color:var(--tinta-2)}
+.caja{max-width:440px;margin:8vh auto 0;padding:24px 20px;background:#fff;border-radius:16px}
+.caja.ancha{max-width:760px;margin:0 auto 16px}
+.de{margin:0 0 6px;color:var(--tinta-2);font-size:14px}
+h1{font:500 25px/1.2 "Inter",system-ui,sans-serif;letter-spacing:-.02em;margin:0 0 10px}
+h2{font:500 20px/1.25 "Inter",system-ui,sans-serif;letter-spacing:-.01em;margin:0 0 8px}
+.caja p{margin:0 0 14px}
+.caja label{display:block;font-weight:500;font-size:14px;margin:14px 0 6px}
+.caja input:not([type=radio]):not([type=checkbox]),.caja textarea{width:100%;font:inherit;font-size:16px;color:inherit;padding:12px;border:1px solid #8a8a90;border-radius:10px;background:#fff}
+#codigo{font-size:26px;letter-spacing:.3em;font-variant-numeric:tabular-nums;max-width:240px;display:block}
+.boton{display:block;width:100%;min-height:52px;margin-top:18px;border:0;border-radius:999px;background:var(--tinta);color:#fff;font:500 16px "Inter",system-ui,sans-serif;cursor:pointer}
+.boton[disabled]{opacity:.6}
+.boton.otro{background:#fff;color:var(--alerta);border:1px solid var(--alerta)}
+.enlace{background:none;border:0;padding:0 4px;min-height:44px;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
+.mal{color:var(--alerta);font-weight:500;margin:12px 0 0!important}
+.modos{border:0;padding:0;margin:0 0 12px}
+.modos legend{font-weight:500;font-size:14px;padding:0}
+.modos label{display:flex;align-items:center;gap:10px;font-weight:400;font-size:16px;margin:0;min-height:44px}
+.modos input,.casilla input{width:22px;height:22px;flex:none;accent-color:var(--tinta);margin:0}
+#lienzo{display:block;width:100%;aspect-ratio:1000/400;border:1px solid #8a8a90;border-radius:10px;background:#fff;touch-action:none;cursor:crosshair}
+#lienzo polyline{fill:none;stroke:#14213d;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+.bajo{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--tinta-2)}
+.caja .casilla{display:flex;gap:12px;align-items:flex-start;font-weight:400;font-size:16px;margin:18px 0 0;padding:4px 0}
+.caja details{border-top:1px solid var(--filete);margin-top:18px;font-size:15px}
+.caja details+details{margin-top:0}
+.caja summary{min-height:48px;display:flex;align-items:center;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.fd-constancia{margin-top:16px!important;font-size:14px}
+.fd-constancia dl{display:grid;grid-template-columns:fit-content(40%) minmax(0,1fr);gap:6px 16px;margin:0 0 12px}
+.fd-constancia dt{color:var(--tinta-2)}.fd-constancia dd{margin:0;overflow-wrap:anywhere}
+@media print{html,body{background:#fff}main{padding:0}.caja{display:none}.fd-constancia{break-before:avoid;break-inside:avoid;margin-top:10mm!important}}
+
+/* <comun> Igual en src/mod/firma.css y en src/firmar/firmar.css. Lo comprueba tests/firma.mjs.
+   Letra y separación por encima del mínimo de la Ley de Consumidores, art. 80.1.b: 2,5 mm de letra y 1,15 mm entre líneas. */
+.fd-papel{max-width:760px;margin:0 auto;padding:clamp(22px,6vw,64px);background:#fff;color:#1a1a1a;border:1px solid #dcdcdc;font:400 16.5px/1.6 Georgia,"Noto Serif","Times New Roman",serif}
+.fd-cab{display:flex;justify-content:space-between;gap:16px;font:400 13px/1.4 Georgia,"Noto Serif",serif;color:#555;border-bottom:1px solid #1a1a1a;padding-bottom:8px}
+.fd-titulo{font:400 27px/1.25 Georgia,"Noto Serif",serif!important;letter-spacing:0!important;margin:30px 0 22px!important}
+.fd-papel h3{font:700 16.5px/1.4 Georgia,"Noto Serif",serif;margin:24px 0 6px;break-after:avoid}
+.fd-texto p{margin:0 0 11px;overflow-wrap:break-word;white-space:pre-wrap}
+.fd-texto ul{margin:0 0 11px;padding-left:22px!important}.fd-texto li{margin:0 0 5px}
+.fd-sello{border:2px solid #8E3B2E;color:#8E3B2E;padding:8px 12px;margin:16px 0 0;font-weight:700}
+.fd-firmas{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:28px 36px;margin-top:40px}
+.fd-firma{break-inside:avoid;font-size:14px;line-height:1.45;overflow-wrap:anywhere}
+.fd-firma b,.fd-firma>span{display:block}
+.fd-hueco{height:92px;border-bottom:1px solid #1a1a1a;margin-bottom:8px;display:flex;align-items:flex-end;overflow:hidden}
+.fd-trazo{height:88px;width:100%;max-width:220px}
+.fd-trazo polyline{fill:none;stroke:#14213d;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+.fd-escrita{font:italic 400 26px/1.2 Georgia,"Noto Serif",serif;color:#14213d;padding-bottom:6px}
+.fd-nota{color:#666;font-size:13px;padding-bottom:6px}
+.fd-pie{margin-top:36px;border-top:1px solid #bbb;padding-top:10px;font-size:13px;line-height:1.5;color:#555}
+.fd-pie p{margin:0 0 4px}
+.fd-huella{font-family:ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+@media print{
+  @page{size:A4;margin:20mm 21mm 18mm;@bottom-right{content:counter(page) " de " counter(pages);font:9pt Georgia,serif;color:#555}}
+  .fd-papel{border:0;max-width:none;padding:0;font-size:11pt;line-height:1.5}
+  .fd-papel h3{font-size:11pt}.fd-titulo{font-size:19pt!important}.fd-firma{font-size:10pt}.fd-pie{font-size:8.5pt}
+  .fd-papel p,.fd-papel li{orphans:3;widows:3}
+  /* La firma nunca va sola en una hoja: se lleva con ella el final del texto. */
+  .fd-firmas{break-before:avoid;break-inside:avoid;margin-top:9mm}.fd-hueco{height:20mm}.fd-texto>:last-child{break-after:avoid}
+}
+/* </comun> */

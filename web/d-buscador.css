@@ -1,0 +1,25 @@
+/* Buscador: lo primero es decir qué se busca, en una frase. Formas redondas y tarjetas que se pasan con el dedo. */
+@font-face{font-family:Grotesk;font-weight:400 700;font-display:swap;src:url(fuentes/grotesk.woff2) format("woff2")}
+.d-buscador{--txt:Grotesk,system-ui,sans-serif;--tit:Grotesk,system-ui,sans-serif;--r:14px;--rc:999px}
+.d-buscador h1,.d-buscador h2{font-weight:700;letter-spacing:-.045em;line-height:1}.d-buscador h1{font-size:clamp(2.3rem,10vw,4.6rem)}.d-buscador h2{font-size:clamp(2rem,8vw,3.4rem)}
+.d-buscador .bt{border-radius:999px;font-weight:700}
+.d-buscador .cab{border:0}
+.d-buscador .hero{margin:0 8px;border-radius:26px;overflow:hidden;display:grid;background:var(--noche);color:#fff;min-height:calc(100svh - 88px)}.d-buscador .hero>*{grid-area:1/1}.d-buscador .hero-f{position:absolute;inset:0;border-radius:inherit}.d-buscador .hero::after{content:"";grid-area:1/1;position:relative;border-radius:inherit;background:linear-gradient(180deg,rgb(0 0 0/.55),rgb(0 0 0/.25) 45%,rgb(0 0 0/.5))}
+.d-buscador .hero .an{position:relative;z-index:1;display:grid;align-content:start;grid-template-rows:auto auto auto 1fr;gap:14px;padding:28px 14px 14px}.d-buscador .hero .an>:not(form){padding-inline:8px}.d-buscador .hero .sub{max-width:38ch}.d-buscador .hero .kk{color:#fff}.d-buscador .hero form{align-self:end}.d-buscador.con-mapa .hero>.mapa{z-index:1;opacity:.5}
+.d-buscador .frase{background:var(--alza);color:var(--tinta);border-radius:20px;padding:20px 18px 14px;display:grid;gap:18px;box-shadow:0 26px 50px -26px rgb(0 0 0/.7)}
+.d-buscador .frase p{font-size:clamp(1.45rem,6.4vw,2.5rem);line-height:1.5;letter-spacing:-.03em;font-weight:500}
+.d-buscador .frase select{max-width:100%;border:0;border-bottom:3px solid var(--dos);border-radius:0;background-color:transparent;padding:2px 26px 2px 0!important;font-weight:700;color:var(--ac);background-position:right 8px center,right 2px center!important;field-sizing:content;cursor:pointer;min-height:44px}
+.d-buscador .frase .bt{width:100%;min-height:56px;font-size:1.0625rem}
+.d-buscador .portada .chips{flex-wrap:nowrap;overflow-x:auto;margin-inline:-20px;padding-inline:20px;scrollbar-width:none}.d-buscador .portada .chips li{flex:0 0 auto}.d-buscador .portada .zonas .chips{flex-wrap:wrap}
+.d-buscador .tj a{background:var(--alza);border-radius:22px;padding:8px 8px 18px;transition:box-shadow .25s,transform .25s}.d-buscador .tj a:hover{box-shadow:0 22px 40px -26px rgb(0 0 0/.55);transform:translateY(-3px)}.d-buscador .tj-c{padding-inline:10px;height:100%;align-content:start}.d-buscador .tj-f{border-radius:16px}.d-buscador .tj-t{font-size:1.1875rem;font-weight:700;letter-spacing:-.02em}.d-buscador .tj-e{font-size:1.1875rem;font-weight:700;color:var(--ac)}
+.d-buscador .rej{gap:16px}
+.d-buscador .vender{background:var(--ac);color:var(--ac-sobre);margin-inline:8px;border-radius:26px}.d-buscador .vender li{border:0;background:rgb(255 255 255/.12);border-radius:18px;padding:18px}
+.d-buscador .fm-caja{background:var(--alza);border-radius:22px;padding:20px}.d-buscador .fm-ok{border:0;padding:0}
+.d-buscador .hechos{gap:8px;background:none;border:0}.d-buscador .hechos div,.d-buscador .hechos div:nth-child(even){background:var(--alza);border:0;border-radius:16px;padding:14px 16px}.d-buscador .hechos dd{font-weight:700}
+.d-buscador .fi-p{font-weight:700;letter-spacing:-.04em}.d-buscador .fija .bt{padding-inline:18px}
+.d-buscador .mapa .resto{fill:#dfe3d8}
+.d-buscador .pie{border-radius:26px 26px 0 0;margin-top:0}
+@media (max-width:699px){.d-buscador .portada .rej{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding:4px 20px 20px;scroll-padding-inline:20px;scrollbar-width:none}.d-buscador .portada .rej .tj{flex:0 0 82vw;scroll-snap-align:start}}
+@media (min-width:700px){.d-buscador .frase{padding:28px}.d-buscador .hero .an{padding-block:48px 28px}}
+@media (min-width:980px){.d-buscador .hero{margin-inline:20px;min-height:min(78svh,780px)}.d-buscador .hero .an{align-content:center;grid-template-rows:none;justify-items:center;text-align:center;gap:22px}.d-buscador .hero h1{max-width:16ch}.d-buscador .hero .sub{margin:0 0 20px}.d-buscador .frase{grid-template-columns:1fr auto;align-items:center;text-align:left;max-width:1080px;padding:26px 30px;border-radius:28px}.d-buscador .frase p{font-size:1.9rem}.d-buscador .frase .bt{width:auto;padding-inline:30px}.d-buscador .gal ul{border-radius:22px}.d-buscador .vender{margin-inline:20px}}
+@media (min-width:1100px){.d-buscador .portada .rej{grid-template-columns:repeat(4,minmax(0,1fr))}}

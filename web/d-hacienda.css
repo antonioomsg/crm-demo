@@ -1,0 +1,24 @@
+/* Hacienda: una fotografía a pantalla completa, letra grande con remates y un paseo en horizontal. */
+@font-face{font-family:Cormorant;font-weight:500;font-display:swap;src:url(fuentes/cormorant.woff2) format("woff2")}
+@font-face{font-family:Cormorant;font-weight:400;font-style:italic;font-display:swap;src:url(fuentes/cormorant-i.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(fuentes/inter-400.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:500 700;font-display:swap;src:url(fuentes/inter-500.woff2) format("woff2")}
+.d-hacienda{--txt:Inter,system-ui,sans-serif;--tit:Cormorant,Georgia,serif}
+.d-hacienda h1{font-size:clamp(2.9rem,13vw,7rem);line-height:.94;letter-spacing:-.02em}.d-hacienda h2{font-size:clamp(2.2rem,8.5vw,4rem);line-height:.98;letter-spacing:-.015em}
+.d-hacienda .logo{font-size:1.75rem;letter-spacing:-.01em}
+.d-hacienda .hero{height:calc(100svh - 64px);min-height:520px;max-height:1000px;display:grid;overflow:hidden;background:var(--noche);color:#fff}
+.d-hacienda .hero>*{grid-area:1/1;min-height:0}.d-hacienda .hero::after{content:"";grid-area:1/1;background:linear-gradient(180deg,rgb(0 0 0/.12) 0,rgb(0 0 0/0) 30%,rgb(0 0 0/.76) 92%)}
+.d-hacienda .hero .an{z-index:1;align-self:end;padding-bottom:40px;display:grid;gap:14px}.d-hacienda .hero .kk{color:#fff}.d-hacienda .hero .sub{max-width:38ch;font-size:1.0625rem}
+.d-hacienda.con-mapa .hero{height:auto;padding-block:40px}.d-hacienda.con-mapa .hero>.mapa{z-index:1;max-width:760px;margin:auto;padding:20px}
+.d-hacienda .abre .an{display:grid;gap:36px}.d-hacienda .gran{font:italic 400 clamp(1.8rem,7.4vw,3.6rem)/1.12 var(--tit);max-width:22ch;text-wrap:balance}
+.d-hacienda .rap{border-width:1px 0;background:none;padding:22px 0}
+.d-hacienda .paseo ul{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-inline:20px;scroll-padding-inline:20px;scrollbar-width:none}.d-hacienda .paseo ul::-webkit-scrollbar{display:none}
+.d-hacienda .paseo li{flex:0 0 84vw;scroll-snap-align:start}.d-hacienda .paseo a{position:relative;display:block;height:min(74svh,680px);overflow:hidden;color:#fff;text-decoration:none;background:var(--noche)}
+.d-hacienda .paseo img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}.d-hacienda .paseo a:hover img{transform:scale(1.03)}
+.d-hacienda .paseo span:not(.ia){position:absolute;inset:auto 0 0;padding:90px 20px 24px;background:linear-gradient(transparent,rgb(0 0 0/.8));display:grid;gap:6px}.d-hacienda .paseo .ia{bottom:auto;top:12px}.d-hacienda .paseo strong{font:500 clamp(1.65rem,6vw,2.6rem)/1.05 var(--tit)}
+.d-hacienda .tj-t{font-size:1.7rem;line-height:1.08}.d-hacienda .tj-d{border-top:1px solid var(--linea);padding-top:10px;margin-top:4px}
+.d-hacienda .vender{background:var(--noche);color:#f4ede1}.d-hacienda .vender .bt{background:#f4ede1;border-color:#f4ede1;color:#1c1914}.d-hacienda .vender li b{font-size:1.75rem}
+.d-hacienda .men nav a{font-size:2.4rem;line-height:1}
+.d-hacienda .fi-t h1{font-size:clamp(2.4rem,9.4vw,4.6rem);line-height:.98}.d-hacienda .fi-p{font-size:2.6rem}.d-hacienda .listado h1{font-size:clamp(2.6rem,11vw,5.4rem)}
+@media (min-width:700px){.d-hacienda .paseo ul{gap:16px;padding-inline:max(32px,calc(50vw - 588px));scroll-padding-inline:max(32px,calc(50vw - 588px))}.d-hacienda .paseo li{flex-basis:min(62vw,860px)}.d-hacienda .hero .an{padding-bottom:64px}}
+@media (min-width:980px){.d-hacienda .hero{height:calc(100svh - 76px)}.d-hacienda .portada .rej .tj:first-child{grid-column:span 2;grid-row:span 2}.d-hacienda .portada .rej .tj:first-child a{grid-template-rows:1fr auto}.d-hacienda .portada .rej .tj:first-child .tj-f{aspect-ratio:auto;height:100%;min-height:420px}.d-hacienda .portada .rej .tj:first-child .tj-t{font-size:2.6rem}}

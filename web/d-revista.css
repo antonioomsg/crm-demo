@@ -1,0 +1,23 @@
+/* Revista: la portada es una tapa con cabecera; dentro, sumario y reportajes a página completa. */
+@font-face{font-family:Instrument;font-weight:400;font-display:swap;src:url(fuentes/instrument.woff2) format("woff2")}
+@font-face{font-family:Instrument;font-weight:400;font-style:italic;font-display:swap;src:url(fuentes/instrument-i.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(fuentes/inter-400.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:500 700;font-display:swap;src:url(fuentes/inter-500.woff2) format("woff2")}
+.d-revista{--txt:Inter,system-ui,sans-serif;--tit:Instrument,Georgia,serif;--rc:999px}
+.d-revista h1,.d-revista h2,.d-revista h3,.d-revista .logo,.d-revista .vender li b,.d-revista .fi-p{font-weight:400;letter-spacing:-.02em}
+.d-revista h1{font-size:clamp(2.8rem,12.5vw,6.4rem);line-height:.94;font-style:italic}.d-revista h2{font-size:clamp(2.5rem,11vw,5.2rem);line-height:.96;font-style:italic}
+.d-revista .logo{font-size:1.75rem}.d-revista .bt{border-radius:999px}
+.d-revista .hero{padding:10px 10px 0}.d-revista .tapa{position:relative;display:grid;height:calc(100svh - 86px);min-height:560px;max-height:1020px;overflow:hidden;color:#fff;background:var(--noche)}.d-revista .tapa>*{grid-area:1/1;min-height:0}.d-revista .tapa::after{content:"";grid-area:1/1;background:linear-gradient(180deg,rgb(0 0 0/.5) 0,rgb(0 0 0/.06) 34%,rgb(0 0 0/.12) 50%,rgb(0 0 0/.78))}
+.d-revista .tapa-m{z-index:1;align-self:start;padding:6px 14px 0;font:400 clamp(3.6rem,21vw,15rem)/.82 var(--tit);letter-spacing:-.045em;text-wrap:balance}
+.d-revista .tapa-n{z-index:1;align-self:end;justify-self:end;writing-mode:vertical-rl;padding:22px 8px;font-size:.8125rem}
+.d-revista .tapa-l{z-index:1;align-self:end;padding:0 46px 26px 16px;display:grid;gap:12px}.d-revista .tapa-l h1{max-width:13ch}.d-revista .tapa-l .sub{max-width:36ch}.d-revista .tapa .mapa{z-index:1;align-self:center;padding:18px}
+.d-revista .sumario ol{counter-reset:s;border-top:1px solid var(--tinta)}.d-revista .sumario li{counter-increment:s;border-bottom:1px solid var(--linea)}.d-revista .sumario a{display:grid;grid-template-columns:52px 1fr;gap:2px 0;padding-block:15px;text-decoration:none;align-items:baseline}.d-revista .sumario a::before{content:counter(s);grid-row:1/3;font:italic 400 2.6rem/.8 var(--tit);color:var(--ac)}.d-revista .sumario li span{font:400 1.5rem/1.12 var(--tit)}.d-revista .sumario small{grid-column:2;color:var(--suave)}.d-revista .sumario a:hover span{font-style:italic}.d-revista .sumario .rap{margin-top:36px}
+.d-revista .rap{border-radius:4px}
+.d-revista .reportajes{padding-top:0}.d-revista .reportajes .rej{grid-template-columns:1fr;gap:64px;margin-top:0;counter-reset:n}.d-revista .reportajes .tj{counter-increment:n}.d-revista .reportajes .tj-f{margin-inline:-20px;aspect-ratio:4/5;border-radius:0}.d-revista .reportajes .tj-t{font-size:clamp(2.2rem,9.6vw,4.4rem);line-height:.98;letter-spacing:-.025em}.d-revista .reportajes .tj-z{font-size:1rem}
+.d-revista .tj-t{font-size:1.75rem;line-height:1.06}
+.d-revista .vender{background:var(--ac);color:var(--ac-sobre)}.d-revista .vender .bt{background:var(--ac-sobre);color:var(--ac);border-color:var(--ac-sobre)}.d-revista .vender li b{font-size:1.9rem}
+.d-revista .desc>div:not([lang])>p:first-child::first-letter,.d-revista .desc>div[lang]>p:first-child::first-letter{float:left;font:400 4.6rem/.74 var(--tit);padding:7px 9px 0 0;color:var(--ac)}
+.d-revista .fi-t h1{font-size:clamp(2.6rem,11vw,5.4rem)}.d-revista .fi-p{font-size:2.5rem}.d-revista .men nav a{font-size:2.5rem;font-style:italic}.d-revista .gal li a{aspect-ratio:4/5}.d-revista .c input,.d-revista .c select,.d-revista .c textarea{border-radius:4px}
+@media (min-width:700px){.d-revista .sumario ol{display:grid;grid-template-columns:1fr 1fr;column-gap:48px}.d-revista .reportajes .tj-f{margin-inline:0;aspect-ratio:3/2}}
+@media (min-width:980px){.d-revista .hero{padding:16px 24px 0}.d-revista .tapa{height:calc(100svh - 108px)}.d-revista .tapa-m{padding:10px 32px 0;white-space:nowrap;font-size:min(calc(212vw/var(--n)),34svh)}.d-revista .tapa-l h1{font-size:min(6.4rem,11svh)}.d-revista .tapa-l{padding:0 80px 36px 32px}.d-revista .reportajes .rej{gap:128px}.d-revista .reportajes .tj a{grid-template-columns:7fr 5fr;gap:56px;align-items:end}.d-revista .reportajes .tj:nth-child(even) a{grid-template-columns:5fr 7fr}.d-revista .reportajes .tj:nth-child(even) .tj-f{order:2}.d-revista .reportajes .tj-f{aspect-ratio:5/4}.d-revista .gal li a{aspect-ratio:auto}.d-revista .sumario ol{grid-template-columns:1fr 1fr 1fr}.d-revista .tj-c{gap:12px}}
+.d-revista .tj-t{font-style:normal}

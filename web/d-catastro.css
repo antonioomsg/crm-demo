@@ -1,0 +1,28 @@
+/* Catastro: hoja de registro, letra estrecha y pesada, el mapa delante y las fincas dibujadas a su tamaño. */
+@font-face{font-family:Archivo;font-weight:400 800;font-stretch:62% 100%;font-display:swap;src:url(fuentes/archivo.woff2) format("woff2")}
+@font-face{font-family:Plex;font-weight:400;font-display:swap;src:url(fuentes/mono.woff2) format("woff2")}
+.d-catastro{--txt:Archivo,system-ui,sans-serif;--tit:Archivo,Impact,sans-serif;--mono:Plex,ui-monospace,monospace}
+.d-catastro h1,.d-catastro h2,.d-catastro .logo,.d-catastro .men nav a,.d-catastro .fi-p{font-weight:800;font-stretch:62%;text-transform:uppercase;letter-spacing:-.005em;line-height:.9}
+.d-catastro h1{font-size:clamp(3rem,15.5vw,8rem)}.d-catastro h2{font-size:clamp(2.4rem,10vw,4.6rem)}.d-catastro .logo{font-size:1.75rem}
+.d-catastro h3,.d-catastro .vender li b{font-weight:700;font-stretch:80%}
+.d-catastro .cab{border-bottom:2px solid var(--tinta)}
+.d-catastro .kk,.d-catastro .tj-z,.d-catastro .nota,.d-catastro .migas,.d-catastro .hechos dt,.d-catastro .cuantas{font-family:var(--mono);font-size:.875rem;font-weight:400}
+.d-catastro .hero>.an:first-child{padding-block:32px;display:grid;gap:26px}.d-catastro .hero-t{display:grid;gap:14px;align-content:center}.d-catastro .sub{max-width:42ch;font-size:1.0625rem}
+.d-catastro .hero-m .hero-f{aspect-ratio:4/3;border:2px solid var(--tinta)}.d-catastro .mapa path{stroke:var(--fondo)}.d-catastro .mapa .resto{fill:#dcd3c1}
+.d-catastro .suma{max-width:none;background:var(--ac);color:var(--ac-sobre);display:grid;grid-template-columns:1fr 1fr;padding-block:22px;gap:14px 20px}.d-catastro .suma div:first-child{grid-column:1/-1}.d-catastro .suma div{display:flex;flex-direction:column-reverse}.d-catastro .suma dd{font:800 clamp(2.6rem,12vw,4rem)/.86 var(--tit);font-stretch:62%}.d-catastro .suma div:first-child dd{font-size:clamp(6rem,29vw,12rem)}
+.d-catastro .escala{background:var(--alza);border-block:2px solid var(--tinta)}
+.d-catastro .escala ul{display:flex;align-items:flex-end;gap:10px;overflow-x:auto;padding:20px 20px 14px;margin:18px -20px 6px;scroll-snap-type:x proximity}
+.d-catastro .escala li{flex:0 0 auto;scroll-snap-align:start;scroll-margin-left:20px}.d-catastro .escala a{display:grid;gap:2px;text-decoration:none;min-width:74px}.d-catastro .escala i{display:block;width:calc(var(--l)*2.7px);aspect-ratio:1;background:repeating-linear-gradient(135deg,var(--ac) 0 2px,transparent 2px 7px);border:2px solid var(--ac);margin-bottom:8px;transition:background-color .2s;transform-origin:left bottom}.d-catastro .escala a:hover i,.d-catastro .escala a:focus-visible i{background-color:var(--ac)}
+.d-catastro .escala b{font:800 1.5rem/1 var(--tit);font-stretch:62%;white-space:nowrap}.d-catastro .escala small{font-family:var(--mono);font-size:.8125rem}
+.d-catastro .rap,.d-catastro .fi-a,.d-catastro .fm-caja{border:2px solid var(--tinta);background:var(--alza)}.d-catastro .fm-caja{padding:20px;box-shadow:6px 6px 0 var(--tinta)}.d-catastro .fm-ok{border:0;padding:0}
+.d-catastro .rej{gap:0;border-top:2px solid var(--tinta)}.d-catastro .tj{border-bottom:1px solid var(--suave)}
+.d-catastro .tj a{grid-template-columns:38% 1fr;gap:16px;padding-block:16px;align-items:start}.d-catastro .tj-f{aspect-ratio:1}
+.d-catastro .tj-t{font-size:1.1875rem;font-weight:700;font-stretch:76%;line-height:1.1;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.d-catastro .tj-d{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;align-items:end;color:var(--tinta)}.d-catastro .cuadro{grid-row:1/4;width:52px;height:52px;align-self:center}.d-catastro .cuadro .marco{fill:none;stroke:var(--suave)}.d-catastro .cuadro .lleno{fill:var(--ac)}.d-catastro .tj-s{font:800 1.9rem/.95 var(--tit);font-stretch:62%;color:var(--ac)}.d-catastro .tj-k{display:none}.d-catastro .tj-e{margin:0;font-family:var(--mono);font-weight:400;font-size:.9375rem}
+.d-catastro .tj-d>:not(.cuadro){grid-column:2}.d-catastro .tj-d:not(:has(.cuadro))>*{grid-column:1/-1}
+.d-catastro .vender{background:var(--noche);color:#f0e9db}.d-catastro .vender .bt{background:var(--ac-claro);border-color:var(--ac-claro);color:var(--noche)}
+.d-catastro .chips a{background:none;border-color:var(--tinta)}.d-catastro .hechos dd{font-weight:700;font-stretch:80%}.d-catastro .fi-p{font-size:2.8rem}.d-catastro .fi-t h1{font-size:clamp(2.6rem,11.5vw,5.4rem)}.d-catastro .listado h1{font-size:clamp(2.8rem,13vw,6rem)}
+@media (min-width:700px){.d-catastro .rej,.d-catastro .lis .rej{grid-template-columns:1fr 1fr;gap:0 32px}.d-catastro .suma{grid-template-columns:2fr 1fr 1fr;align-items:end;padding-inline:max(32px,calc(50vw - 588px))}.d-catastro .suma div:first-child{grid-column:auto}}
+@media (min-width:980px){.d-catastro .hero>.an:first-child{grid-template-columns:6fr 6fr;gap:40px;padding-block:44px}.d-catastro .hero-m{align-self:center}.d-catastro .tj a{grid-template-columns:200px 1fr}.d-catastro .tj-f{aspect-ratio:4/3}.d-catastro .escala i{width:calc(var(--l)*3.4px)}}
+.d-catastro .listado .tj-t,.d-catastro .otras .tj-t{text-transform:none;letter-spacing:0}
+@media (max-width:979px){.d-catastro .fi-a{padding:18px}}
