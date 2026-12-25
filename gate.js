@@ -86,14 +86,19 @@
     }
   }
 
+  // A quien lleva las redes el servidor le manda solo lo suyo, ya recortado. Los demás leen la agencia entera.
+  const leerTodo = async (empresa, rol) => (rol === 'redes' ? (await rpc('crm_leer')) || [] : registros(empresa));
+
   // Lo que la aplicación puede pedir al servidor. Los archivos van al bucket privado, en la carpeta de la empresa.
   const servicio = (empresa, rol) => ({
     empresa, rol, rpc: (fn, args) => vigilar(rpc(fn, args)),
     funcion: (nombre, cuerpo = {}) => pedir(`/functions/v1/inmo-${encodeURIComponent(nombre)}`, { method: 'POST', headers: json, body: JSON.stringify(cuerpo) }, { espera: 60000 }).then((r) => r.json()),
     usuario: { id: ses.usuario.id || '', email: correo },
-    leer: () => vigilar(registros(empresa.id), true),
+    leer: () => vigilar(leerTodo(empresa.id, rol), true),
     subir: (ruta, archivo, tipo) => pedir(`/storage/v1/object/inmo/${enRuta(`${empresa.id}/${ruta}`)}`, { method: 'POST', headers: { 'Content-Type': tipo, 'cache-control': 'max-age=3600' }, body: archivo }, { espera: 180000 }).then(() => `${empresa.id}/${ruta}`),
+    // A quien lleva las redes, enlaces cortos: si copia uno, a los diez minutos ya no abre nada.
     firmar: async (rutas, segundos) => {
+      if (rol === 'redes') segundos = Math.min(segundos, 600);
       const r = await pedir('/storage/v1/object/sign/inmo', { method: 'POST', headers: json, body: JSON.stringify({ expiresIn: segundos, paths: rutas }) });
       return Object.fromEntries((await r.json()).filter((x) => x.signedURL).map((x) => [x.path, `${SB}/storage/v1${x.signedURL}`]));
     },
@@ -128,7 +133,7 @@
       const [[cod], [empresa], filas] = await Promise.all([
         api('app_codigo?select=codigo&order=creado.desc&limit=1').then((r) => r.json()),
         api(`empresas?select=*&id=eq.${encodeURIComponent(miembro.empresa_id)}`).then((r) => r.json()),
-        registros(miembro.empresa_id),
+        leerTodo(miembro.empresa_id, miembro.rol),
       ]);
       if (!cod || !empresa) throw fallo('servidor', '');
       await loadApp(cod.codigo);
