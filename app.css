@@ -592,6 +592,12 @@ ul.pulse2 .dl{grid-area:d}
 /* acciones de «Lo suyo» */
 .tb-acciones{display:flex;gap:8px 12px;justify-content:flex-end;align-items:center}
 .tb-acciones .link{min-height:44px}
+/* encajes cerrados en el plan gratuito */
+.tb-tapado{display:flex;align-items:flex-start;gap:12px}
+.tb-candado{flex:none;width:18px;height:18px;padding:7px;border-radius:50%;box-sizing:content-box;background:#f0f0f3;fill:none;stroke:var(--tinta);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.tb-ver{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:center;font-size:14px;color:var(--tinta-2);margin:0 0 8px}
+.tb-ver a{display:inline-flex;align-items:center;min-height:44px;color:var(--tinta-2)}
+.tb-ver a[aria-current]{color:var(--tinta);font-weight:500;text-decoration:none}
 /* formulario corto */
 .tb-form{display:grid;gap:22px}
 .tb-form fieldset{border:0;margin:0;padding:0;min-width:0}
